@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ring Run</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="game-root" class="game-root"></div>
+
+    <div class="hud">
+      <p class="hud__eyebrow">Third-Person Demo</p>
+      <h1 class="hud__title">Ring Run</h1>
+      <p class="hud__score" id="score">Rings 0 / 10</p>
+      <p class="hud__hint" id="hint">Use W/S or up/down to move, and A/D or left/right to steer.</p>
+    </div>
+
+    <div class="touch-controls" id="touch-controls" aria-label="Touch driving controls" hidden>
+      <button class="touch-controls__button touch-controls__button--up" data-control="up" aria-label="Move forward">▲</button>
+      <button class="touch-controls__button touch-controls__button--left" data-control="left" aria-label="Turn left">◀</button>
+      <button class="touch-controls__button touch-controls__button--down" data-control="down" aria-label="Reverse">▼</button>
+      <button class="touch-controls__button touch-controls__button--right" data-control="right" aria-label="Turn right">▶</button>
+    </div>
+
+    <script type="module" src="./src/main.mjs"></script>
+  </body>
+</html>
